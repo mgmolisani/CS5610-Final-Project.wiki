@@ -12,17 +12,17 @@ Yelp and Foursquare on the other hand are great for specifying exactly what you 
 
 We all make playlists for our music and share these playlists with friends. We can add singles to playlists, albums to playlists, entire artists to playlists. We can go to our friends profile, see what they are listening to, and even follow their public playlists. We have ways to discover new music from the previous songs that we have played based on genre and what others who have played that music listen to. These concepts can be applied in the exact same way to events.
 
-Businesses already have public calendars and make many posts about events to their social media sites making getting started easy. Users would be able to make event lists from single events, weekly events, or even all the events at a single business or location. They can separate their event lists by what type of events they fill it with like "family friendly" or "date nights". They could also share events that they have actually been to along with photos and posts. Searching and discovery would be filterable so you can find new events just like you would when finding new music. Users will be able to interact with each other and share their event lists with each other. Optionally, you could find others who are interested in the same events as you and follow their public lists. Businesses will have profiles showcasing their events for user to discuss and follow. They should also be able to integrate with their existing social media sites to avoid duplicating data. It would also be nice to share a public API so users could populate their own sites calendars with the same info.
+Businesses already have public calendars and make many posts about events to their social media sites making getting started easy. Users would be able to make event lists from single events, weekly events, or even all the events at a single business or location. They can separate their event lists by what type of events they fill it with like "family friendly" or "date nights". They could also share events that they have actually been to along with photos and posts. Searching and discovery would be filterable so you can find new events just like you would when finding new music. Users will be able to interact with each other and share their event lists with each other. Optionally, you could find others who are interested in the same events as you and follow their public lists. Businesses will have profiles showcasing their events for users to discuss and follow. They should also be able to integrate with their existing social media sites to avoid duplicating data. It would also be nice to share a public API so users could populate their own sites' calendars with the same info.
 
 This would be a cohesive solution to finding events that you enjoy without the extra bloat associated with current social media platforms and the extra time associated with finding it across multiple pages and sites.
 
 ### Target Audience
 
-The primary target audience would be businesses that host events and people who enjoy getting out and going to events. Businesses that have events span multiple different categories. There are venues with bands that play every night and then there are bars that might have trivia every tuesday. Businesses might have one event a year or something every single night. No matter what, if a business is having an event, they want people to know about it. And there are certainly people that want to know about it. There is no particular type of person that this would target as everyone is looking for something different to do. If you are tired of having to search through hundreds of posts and profiles just to find something to do for the weekend, this would be an option. On the other hand, if you want to have something to do everyday all managed in one place and build off of what others have discovered that are similar to your interests, this application would also work well.
+The primary target audience would be businesses that host events and people who enjoy getting out and going to events. Businesses that have events span multiple different categories. There are venues with bands that play every night and then there are bars that might have trivia every tuesday. Businesses might have one event a year or something every single night. No matter what, if a business is having an event, they want people to know about it. And there are certainly people that want to know about it. There is no particular type of person that this would target as everyone is looking for something different to do. If you are tired of having to search through hundreds of posts and profiles just to find something to do for the weekend, this would be an option. On the other hand, if you want to have something to do everyday all managed in one place and built off of what others have discovered that are similar to your interests, this application would also work well.
 
 ### Data Sources
 
-The data sources that I plan to use for this project include Facebook's Event API, Instagrams User API, and Google's Map API
+The data sources that I plan to use for this project include Facebook's Event API, Instagrams User API, and Google's Map API to name a few.
 
 *  Facebook Events: https://developers.facebook.com/docs/graph-api/reference/event/
    -  Useful for things like linking events and importing events from Facebook
@@ -39,7 +39,7 @@ The video game industry is an enormous market pulling in over 18.4bn USD a year.
 
 ### Proposed Solution
 
-A multi-game guild managing application.
+A multi-game team managing/following application.
 
 This application would have two main functions between users and the collectives.  Users would primarily be able to find groups that they want to be a part of so that they can join or apply based on criteria such as playstyle, games, schedule, and then some game specific criteria such as faction. They would be able to interact with their groups based on permissions admins have given them. They would also be able to follow players or groups that they want updates for like the Overwatch League teams to watch things like highlights, how-tos, stats, and streams from sites like Twitch. Users would also be able to make all of the aforementioned posts.
 
@@ -66,7 +66,7 @@ There are many games with many APIs so I will only give a small subset here:
 
 ### Problem Statement
 
-This is actually my father's business which he is the only employee of (other than myself sometimes). The problem is that his website is not a reflection of how hard he works. While it primarily informational, it does double as an online store for heat exchangers and associated equipment such as industrial fans. it currently lacks an intuitive interface and administration is not managed on the site itself.
+This is actually my father's business which he is the only employee of (other than myself sometimes). The problem is that his website is not a reflection of how hard he works. While it it primarily informational, it does double as an online store for heat exchangers and associated equipment such as industrial fans. It currently lacks an intuitive interface and administration is not managed on the site itself.
 
 ### Proposed Solution
 
@@ -74,10 +74,10 @@ Update the website to reflect the hard work my father and the business have done
 
 ### Target Audience
 
-The target audience are those that require heat exchangers which ranges between industrial salt mines for ventilation and custom intercoolers for BMWs. The audience may be individuals or companies which allows for multiple user types. user communication would not be as much in the forefront but could be expanded with ways to communicate on product pages or with each other about recent purchases. Some stocked items are not custom built and are off the shelf products from other companies so allowing those companies to create profiles would create a way for direct communication with the OEM.
+The target audience are those that require heat exchangers which ranges between industrial salt mines for ventilation and custom intercoolers for BMWs. The audience may be individuals or companies which allows for multiple user types. user communication would not be as much in the forefront but could be expanded with ways to communicate on product pages or with each other about recent purchases. Some stocked items are not custom built and are off the shelf products from other companies so allowing those companies to create profiles would create a way for direct communication with the OEMs.
 
 ### Data Sources
 
-This requires very little outside of the business but as it is a store it could take advantage of payment systems created by Paypal and Google Pay
+This requires very little outside of the business but as it is a store it could take advantage of payment systems created by Paypal and Google Pay.
 
 *  Google Pay: https://developers.google.com/pay/api/web/guides/setup
