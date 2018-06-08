@@ -1,7 +1,3 @@
-# Research
-
-***
-
 ## 1. Event Playlist
 
 ### Problem Statement
