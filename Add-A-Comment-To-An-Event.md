@@ -1,0 +1,1 @@
+Once you are logged in, navigate to an event page. Once on an event, the bottom of the page will populate with user comments. At the bottom of that list will be an area where a new comment can be made. Write you comment, and hit the add comment button to add it to the event.  These comments are visible to anyone who can naturally navigate to the event.
