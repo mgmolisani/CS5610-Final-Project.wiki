@@ -1,1 +1,1 @@
-how to click a button
+Very easy. It is done just like in the rest of the app. Homogeneous!!!! Once the search list is populated, you can follow (or unfollow) directly from that screen. or click the name of the user/event to navigate to its page. Any user logged in or not can view the content of the searched results!
